@@ -1,0 +1,153 @@
+export type Product = {
+  id: number;
+  name: string;
+  category: string;
+  price: number;
+  originalPrice?: number;
+  rating: number;
+  reviewCount: number;
+  image: string;
+  badge?: "sale" | "new" | "hot";
+  description: string;
+};
+
+export const CATEGORIES = ["All", "Headphones", "Watches", "Sneakers", "Bags", "Sunglasses"];
+
+export const PRODUCTS: Product[] = [
+  {
+    id: 1,
+    name: "AirPulse Pro Headphones",
+    category: "Headphones",
+    price: 149.99,
+    originalPrice: 229.99,
+    rating: 4.8,
+    reviewCount: 2341,
+    image: "https://media.licdn.com/dms/image/sync/v2/D5627AQG-diFDLptByg/articleshare-shrink_800/articleshare-shrink_800/0/1737152562674?e=2147483647&v=beta&t=Ubye-tUGiRmjVqc6WQIU1ZbwhI98lsf926YgrijLvI0",
+    badge: "sale",
+    description: "Premium wireless noise-cancelling headphones with 40hr battery life.",
+  },
+  {
+    id: 2,
+    name: "Chronos Elite Watch",
+    category: "Watches",
+    price: 299.99,
+    rating: 4.9,
+    reviewCount: 876,
+    image: "https://media.dcrainmaker.com/images/2016/08/Garmin-Fenix-Chronos-Lineup-5.jpg",
+    badge: "new",
+    description: "Swiss-inspired minimalist watch with sapphire crystal glass.",
+  },
+  {
+    id: 3,
+    name: "UrbanRun X9 Sneakers",
+    category: "Sneakers",
+    price: 119.99,
+    originalPrice: 159.99,
+    rating: 4.7,
+    reviewCount: 3102,
+    image: "https://i.ytimg.com/vi/Km7fikfpR_E/hqdefault.jpg",
+    badge: "sale",
+    description: "Lightweight performance sneakers for everyday urban running.",
+  },
+  {
+    id: 4,
+    name: "Studio Bass Headphones",
+    category: "Headphones",
+    price: 89.99,
+    rating: 4.5,
+    reviewCount: 1204,
+    image: "https://m.media-amazon.com/images/I/61abmeWd-UL.jpg",
+    badge: "hot",
+    description: "Deep bass studio headphones with foldable design.",
+  },
+  {
+    id: 5,
+    name: "Nomad Leather Tote",
+    category: "Bags",
+    price: 189.99,
+    originalPrice: 249.99,
+    rating: 4.6,
+    reviewCount: 542,
+    image: "https://m.media-amazon.com/images/I/61YN6AwPiOL._AC_UY1000_.jpg",
+    badge: "sale",
+    description: "Full-grain leather tote with laptop compartment.",
+  },
+  {
+    id: 6,
+    name: "Apex Sport Sunglasses",
+    category: "Sunglasses",
+    price: 79.99,
+    rating: 4.4,
+    reviewCount: 987,
+    image: "https://airbornesportswear.com/cdn/shop/files/Green2_800x.jpg?v=1688775599",
+    description: "Polarized UV400 sport sunglasses with wraparound frame.",
+  },
+  {
+    id: 7,
+    name: "SmartPulse Watch Pro",
+    category: "Watches",
+    price: 199.99,
+    originalPrice: 279.99,
+    rating: 4.7,
+    reviewCount: 1543,
+    image: "https://smartpulsestore.com/cdn/shop/files/2d6f91ab-a0e9-4153-aa7c-29f8a297bc37.webp?v=1763984413&width=1445",
+    badge: "sale",
+    description: "Advanced fitness smartwatch with health monitoring.",
+  },
+  {
+    id: 8,
+    name: "CloudStep Air Sneakers",
+    category: "Sneakers",
+    price: 139.99,
+    rating: 4.8,
+    reviewCount: 2210,
+    image: "http://ramblersafety.com/cdn/shop/files/IMG-2278.jpg?v=1764588584",
+    badge: "new",
+    description: "Ultra-cushioned sneakers with cloud-foam midsole technology.",
+  },
+  {
+    id: 9,
+    name: "Retro Aviator Sunglasses",
+    category: "Sunglasses",
+    price: 59.99,
+    originalPrice: 89.99,
+    rating: 4.3,
+    reviewCount: 765,
+    image: "https://m.media-amazon.com/images/I/51noCk6HbkL._AC_UY1000_.jpg",
+    badge: "sale",
+    description: "Classic gold-frame aviator sunglasses with gradient lenses.",
+  },
+  {
+    id: 10,
+    name: "Venture Backpack Pro",
+    category: "Bags",
+    price: 129.99,
+    rating: 4.6,
+    reviewCount: 1876,
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbye5jceBd4Gzx_X6cd6PP1HxsbF2I2ZMXwA&s",
+    badge: "hot",
+    description: "Waterproof 30L travel backpack with USB charging port.",
+  },
+  {
+    id: 11,
+    name: "EarBuds Ultra Wireless",
+    category: "Headphones",
+    price: 69.99,
+    originalPrice: 99.99,
+    rating: 4.5,
+    reviewCount: 4521,
+    image: "https://m.media-amazon.com/images/I/513NQdmdMXL._AC_UF894,1000_QL80_.jpg",
+    badge: "sale",
+    description: "True wireless earbuds with active noise cancellation.",
+  },
+  {
+    id: 12,
+    name: "Heritage Canvas Bag",
+    category: "Bags",
+    price: 89.99,
+    rating: 4.4,
+    reviewCount: 432,
+    image: "https://www.missionmercantile.com/cdn/shop/products/Mission-Mercantile-Leather-Goods-Heritage-Waxed-Canvas-Commuter-Tote-6.jpg?v=1695853274&width=1445",
+    description: "Waxed canvas messenger bag with leather accents.",
+  },
+];
